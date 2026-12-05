@@ -1,0 +1,11 @@
+{
+    "apiVersion":  1,
+    "id":  "drawing-pad",
+    "name":  "Drawing Pad",
+    "version":  "0.1.0",
+    "minAppVersion":  "0.4.1",
+    "description":  "Draw on a read-only question reference and send your working along with the learner\u0027s submission.",
+    "main":  "main.js",
+    "backend":  "backend.cjs",
+    "styles":  "styles.css"
+}

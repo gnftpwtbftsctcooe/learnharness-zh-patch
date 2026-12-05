@@ -1,0 +1,11 @@
+{
+    "apiVersion":  1,
+    "id":  "coding-questions",
+    "name":  "Coding Questions",
+    "version":  "0.1.0",
+    "minAppVersion":  "0.4.1",
+    "description":  "Teaching questions and coding exercises with syntax highlighting and automated tests, run with tools already installed on your machine. Code runs with your user permissions on this machine, not in a sandbox.",
+    "main":  "main.js",
+    "backend":  "backend.cjs",
+    "styles":  "styles.css"
+}

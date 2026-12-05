@@ -1,0 +1,61 @@
+{
+  "app": "LearnHarness",
+  "chunks": [
+    {
+      "rel": "resources/server/standalone/.next/static/chunks/2h169xzjbj3d-.js",
+      "orig": "ea99a0fdde3796d981cfd0197fae4a082b1177c6d69929606422f9dd5c20cc97",
+      "new": "ad63149e76b1dd39e39f4ac59043e772eae09437d90820a82276630de2659b31",
+      "bytes": 1996602
+    },
+    {
+      "rel": "resources/server/standalone/.next/static/chunks/25rwkz_spztye.js",
+      "orig": "1a3bd69618a02025a7687a82d291d163beb6e2a8ed3a95c09462554832b9d57f",
+      "new": "fa270369610223d5ef828be262e218f55102d4b51b52bb97280dca3c49c95394",
+      "bytes": 68067
+    },
+    {
+      "rel": "resources/server/standalone/.next/static/chunks/438dhf6s10m4g.js",
+      "orig": "08ecbddd6e4bf7907cdee80a408283940b7d583b1c36824df92c9bcd7e88ba82",
+      "new": "fc4e23a081909f8e897c4314c1e84efd1050ce2a10af230217a7d6e140bf9e07",
+      "bytes": 5716
+    },
+    {
+      "rel": "resources/server/standalone/.next/server/chunks/ssr/[root-of-the-server]__0s7wibr5_xmwv._.js",
+      "orig": "18305b9fcdb83205e50b263bede3c613cb0ff0717a3c1380d0b74a67b5078549",
+      "new": "917d57124fb657c1b8f927813f868245f90884083c83f6aaad9c6a36edd5f4fe",
+      "bytes": 1541255
+    },
+    {
+      "rel": "resources/server/standalone/.next/server/chunks/ssr/_0uwg9ron7184-._.js",
+      "orig": "17a4ba913b21d85d13f02b97bec48682812d5044e178437574a1d09bd1a62d09",
+      "new": "e1ff860e8c49e8d47d0e7306ad917b1cf4633e26a922407292d974ba9fbd3d1c",
+      "bytes": 68940
+    }
+  ],
+  "plugins": [
+    {
+      "id": "coding-questions",
+      "rel": "resources/server/standalone/core-plugins/coding-questions/manifest.json",
+      "name": "编码题",
+      "orig_name": "Coding Questions"
+    },
+    {
+      "id": "drawing-pad",
+      "rel": "resources/server/standalone/core-plugins/drawing-pad/manifest.json",
+      "name": "画板",
+      "orig_name": "Drawing Pad"
+    },
+    {
+      "id": "flashcards",
+      "rel": "resources/server/standalone/core-plugins/flashcards/manifest.json",
+      "name": "闪卡",
+      "orig_name": "Flashcards"
+    },
+    {
+      "id": "rich-code-blocks",
+      "rel": "resources/server/standalone/core-plugins/rich-code-blocks/manifest.json",
+      "name": "富代码块",
+      "orig_name": "Rich Code Blocks"
+    }
+  ]
+}
